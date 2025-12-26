@@ -68,36 +68,20 @@ Click the send button or press Enter to send your message
 Wait for the AI response to appear in the chat area
 Continue the conversation by sending more messages
 
-Step 4: Local Server Setup (Recommended)
-If using XAMPP, place the project folder in the htdocs directory
-Access the application via http://localhost/sircarl/group/katrina/openai/
-If using Live Server, right-click on index.html and select Open with Live Server
-
 SCREENSHOTS
 
-Screenshot 1: Desktop View
-The chatbot interface displays a header with the title, a main chat area showing conversation history, an input field with send button, and a footer with API credits. The layout is centered with a maximum width for optimal readability.
-
-Screenshot 2: Mobile View
-The mobile responsive design adapts the interface for smaller screens. The chat messages, input field, and buttons are optimized for touch interaction with appropriate sizing and spacing.
-
-Screenshot 3: Loading State
-When processing a request, a loading spinner and processing text appear below the input field. The send button is disabled during this time to prevent duplicate requests.
-
-Screenshot 4: Error Handling
-Error messages are displayed in a red container above the input field when API requests fail, network issues occur, or invalid inputs are detected.
+<img width="1174" height="757" alt="image" src="https://github.com/user-attachments/assets/2b48b76e-80e6-4901-8cc7-d76691c746d4" />
 
 MEMBERS LISTED AND ROLES
 
-Member 1: API and Authentication Handler
-Responsible for implementing the OpenAI API integration, setting up authentication headers, handling API requests and responses, and managing the config.js file for API key storage.
+-Katrina Claire: API and Authentication Handler
 
-Member 2: JavaScript Logic and Data Processing
-Responsible for writing the core JavaScript functions, implementing async/await for API calls, processing API responses, handling user input validation, and managing the chat message flow.
+-Pia Olga: JavaScript Logic and Data Processing
 
-Member 3: UI and CSS Designer
-Responsible for designing the user interface, creating responsive CSS layouts, implementing loading animations, styling error messages, and ensuring the design works across all screen sizes including mobile devices.
 
-Member 4: GitHub and Documentation Manager
-Responsible for setting up the GitHub repository, managing branches and pull requests, creating the README documentation, organizing project files, and ensuring proper version control practices are followed.
+-Kevin Cuaresma: UI and CSS Designer
+
+
+-Aira Queroda: GitHub and Documentation Manager
+
 
